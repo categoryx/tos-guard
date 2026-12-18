@@ -49,7 +49,7 @@
       "url": "https://www.anthropic.com/legal/consumer-terms",
       "effective": "2025-10-08",
       "read_on": "2026-12-18",
-      "note": "The fetch on read_on was served the UK-resident version (Anthropic Ireland, Limited). Other regions may see different wording.",
+      "note": "Anthropic serves this page by region. The UK-resident version (Anthropic Ireland, Limited) was read from the UK; the US version was read via a US GitHub Actions runner. Both showed effective 2025-10-08. Quotes are the UK wording; where the US wording differs it is recorded under variants.",
       "watch": {
         "start": "Welcome to Anthropic!",
         "end": "Research Policy Commitments Company"
@@ -101,7 +101,15 @@
       "source": "consumer-terms",
       "section": "2. Account creation and access",
       "quote": "You may not share your Account login information, Anthropic API key, or Account credentials with anyone else or make your Account available to anyone else.",
-      "region": "uk"
+      "region": "uk",
+      "variants": [
+        {
+          "region": "us",
+          "quote": "You may not share your Account login information, Anthropic API key, or Account credentials with anyone else. You also may not make your Account available to anyone else.",
+          "read_on": "2026-12-18",
+          "how": "read from the page as served to a GitHub Actions runner (US), terms-watch run 50249302330"
+        }
+      ]
     },
     "CT-3-COMPETE": {
       "source": "consumer-terms",

@@ -138,7 +138,7 @@ The repo does not contain copies of Anthropic's terms, only links, short quotes 
 - **It matches patterns. It does not understand programs.** When the same file reads your login and talks to another server, ToS Guard says so, but it cannot prove the login is what gets sent.
 - **It cannot see** scrambled (obfuscated or minified) code, code downloaded when the program runs, compiled programs, files over 1 MB, or `node_modules` and similar folders (unless you pass `--include-vendored`).
 - **It can be wrong both ways.** Security tools and safety research contain the same words as the things they defend against. Those warnings carry low confidence. Our checks on real projects still produced some false alarms. Read before you judge.
-- **Terms differ by region and change over time.** We read the Consumer Terms as served to a UK resident. Your version may differ.
+- **Terms differ by region and change over time.** Anthropic serves different Consumer Terms by region. We have checked the UK and US versions; where their wording differs, both quotes are recorded. Other regions may differ again.
 - **It does not know your situation.** Some things are allowed with Anthropic's permission, and security testing is allowed on systems you are authorised to test.
 
 ## For developers

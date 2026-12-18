@@ -56,5 +56,5 @@ The `aup-*` rules cover dual-use security tooling. The Usage Policy allows autho
 ## Limits to state
 
 - Heuristic regex matching per file. Co-occurrence is not data flow.
-- The Consumer Terms text was read from the UK-resident version. Wording can differ by region.
+- Anthropic serves the Consumer Terms by region. The UK and US versions were checked, and regional wording appears under `variants`. Other regions may differ.
 - Terms change. `node scripts/terms-watch.mjs` re-checks every quote and reports changes to the cited pages. A weekly GitHub Action runs the same check.

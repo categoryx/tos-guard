@@ -13,7 +13,7 @@ export function toJSON(result, rules, meta) {
   const clauses = Object.fromEntries(usedClauses.map((id) => {
     const c = rules.clauses[id];
     const s = rules.sources[c.source];
-    return [id, { source: s.title, url: s.url, section: c.section, quote: c.quote, read_on: s.read_on, effective: s.effective }];
+    return [id, { source: s.title, url: s.url, section: c.section, quote: c.quote, region: c.region ?? null, variants: c.variants ?? [], read_on: s.read_on, effective: s.effective }];
   }));
   const usedRules = [...new Set(result.findings.map((f) => f.rule))];
   const st = staleness(rules.terms_last_checked);
@@ -75,6 +75,7 @@ export function toText(json) {
       L.push(`  ${id}: ${c.source}, ${c.section}`);
       L.push(`    ${c.url}  (effective ${c.effective}; we read it on ${c.read_on})`);
       L.push(...wrap(`"${c.quote}"`, 92, '    '));
+      for (const v of c.variants) L.push(...wrap(`${v.region.toUpperCase()} version: "${v.quote}"`, 92, '    '));
     }
     L.push('');
   }
