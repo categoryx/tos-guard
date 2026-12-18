@@ -1,0 +1,16 @@
+{
+  "name": "tos-guard",
+  "version": "1.0.0",
+  "description": "Static pre-install scanner that flags code likely to breach Anthropic's Consumer Terms, Commercial Terms or Usage Policy. Heuristic flagger, not legal advice.",
+  "type": "module",
+  "bin": { "tos-guard": "bin/tos-guard.mjs" },
+  "files": ["bin", "src", "rules", "scripts", "SKILL.md", "README.md", "CHANGELOG.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test/",
+    "terms-watch": "node scripts/terms-watch.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "keywords": ["claude", "anthropic", "terms-of-service", "usage-policy", "supply-chain", "static-analysis", "claude-code", "skill"],
+  "dependencies": {}
+}

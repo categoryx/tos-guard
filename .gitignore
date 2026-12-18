@@ -1,0 +1,6 @@
+STATUS.txt
+REPORT.md
+node_modules/
+*.report.json
+.DS_Store
+ADDENDUM-*.md

@@ -1,0 +1,46 @@
+name: terms-watch
+
+# Weekly check that Anthropic's terms pages still say what the rules quote.
+# On any change (or a missing quote, or a page that can no longer be fetched) the job fails
+# and opens one issue so a human reviews the rules.
+on:
+  schedule:
+    - cron: '17 6 * * 1'   # Mondays 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      # Last run's page copies live in the Actions cache, not in the repo.
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/tos-guard/terms
+          key: terms-${{ github.run_id }}
+          restore-keys: terms-
+      - name: Run terms-watch
+        id: watch
+        run: |
+          set +e
+          node scripts/terms-watch.mjs | tee watch-output.txt
+          echo "code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+      - name: Open an issue if anything changed
+        if: steps.watch.outputs.code != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          title="terms-watch: Anthropic terms changed or could not be checked"
+          if [ -z "$(gh issue list --state open --search "in:title $title" --json number --jq '.[].number')" ]; then
+            { echo "terms-watch exited with code ${{ steps.watch.outputs.code }} on $(date -u +%F)."; echo; echo '```'; cat watch-output.txt; echo '```'; echo; echo "Review the rules against the current terms, then run \`node scripts/terms-watch.mjs --update\` and commit."; } > body.md
+            gh issue create --title "$title" --body-file body.md
+          fi
+          exit 1

@@ -1,0 +1,35 @@
+{
+  "checked_on": "2026-12-18",
+  "sources": {
+    "consumer-terms": {
+      "url": "https://www.anthropic.com/legal/consumer-terms",
+      "sha256": "2924b22f827b6d9ec95850d520c92c96df2a0a43c1b292c5ffdd3547eded3687",
+      "effective": "2025-10-08",
+      "chars": 33703
+    },
+    "commercial-terms": {
+      "url": "https://www.anthropic.com/legal/commercial-terms",
+      "sha256": "9d4975049fa12cef22ffe02812b21dca6a0236d9a3837f5d60a6033d5cbbd9b7",
+      "effective": "2025-06-17",
+      "chars": 24347
+    },
+    "usage-policy": {
+      "url": "https://www.anthropic.com/legal/aup",
+      "sha256": "f53fd0d9fa35d88442131f2c55287116903793418e359e5455e7f2eff382dc8b",
+      "effective": "2026-12-08",
+      "chars": 31396
+    },
+    "claude-code-legal": {
+      "url": "https://code.claude.com/docs/en/legal-and-compliance",
+      "sha256": "de017a4291007adae54d0ca69035a3f7673fccbce64e21cbcd79b512070d1607",
+      "effective": null,
+      "chars": 5787
+    },
+    "agent-sdk-overview": {
+      "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+      "sha256": "daf64721dfb9afb6303cccf96c82f6a84a6d4ec3e2f4064baca9df01f5657f1f",
+      "effective": null,
+      "chars": 405
+    }
+  }
+}

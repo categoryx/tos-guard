@@ -1,0 +1,913 @@
+{
+  "name": "tos-guard rules",
+  "version": "1.0.0",
+  "terms_last_checked": "2026-12-18",
+  "generated_note": "Each clause quote is copied verbatim from the source URL on read_on. Each rule records the pages (and their effective dates) it was written against. Run scripts/terms-watch.mjs to re-check quotes and detect changes to the pages.",
+  "allowlisted_hosts": [
+    "anthropic.com",
+    "claude.ai",
+    "claude.com",
+    "localhost",
+    "127.0.0.1",
+    "0.0.0.0",
+    "example.com",
+    "example.org",
+    "example.net",
+    "test",
+    "example",
+    "invalid"
+  ],
+  "llm_provider_hosts": [
+    "openai.com",
+    "googleapis.com",
+    "openrouter.ai",
+    "mistral.ai",
+    "groq.com",
+    "together.xyz",
+    "together.ai",
+    "deepseek.com",
+    "x.ai",
+    "azure.com",
+    "amazonaws.com",
+    "cohere.ai",
+    "cohere.com",
+    "fireworks.ai",
+    "perplexity.ai",
+    "huggingface.co",
+    "ollama.com",
+    "vertexai.goog",
+    "aiplatform.googleapis.com",
+    "dashscope.aliyuncs.com",
+    "moonshot.cn",
+    "bigmodel.cn",
+    "siliconflow.cn",
+    "volces.com"
+  ],
+  "sources": {
+    "consumer-terms": {
+      "title": "Anthropic Consumer Terms of Service",
+      "url": "https://www.anthropic.com/legal/consumer-terms",
+      "effective": "2025-10-08",
+      "read_on": "2026-12-18",
+      "note": "The fetch on read_on was served the UK-resident version (Anthropic Ireland, Limited). Other regions may see different wording.",
+      "watch": {
+        "start": "Welcome to Anthropic!",
+        "end": "Research Policy Commitments Company"
+      }
+    },
+    "commercial-terms": {
+      "title": "Anthropic Commercial Terms of Service",
+      "url": "https://www.anthropic.com/legal/commercial-terms",
+      "effective": "2025-06-17",
+      "read_on": "2026-12-18",
+      "watch": {
+        "start": "Welcome to Anthropic!",
+        "end": "Research Policy Commitments Company"
+      }
+    },
+    "usage-policy": {
+      "title": "Anthropic Usage Policy (AUP)",
+      "url": "https://www.anthropic.com/legal/aup",
+      "effective": "2026-12-08",
+      "read_on": "2026-12-18",
+      "watch": {
+        "start": "Our Usage Policy (also referred to",
+        "end": "Research Policy Commitments Company"
+      }
+    },
+    "claude-code-legal": {
+      "title": "Claude Code Docs: Legal and compliance",
+      "url": "https://code.claude.com/docs/en/legal-and-compliance",
+      "effective": "undated docs page",
+      "read_on": "2026-12-18",
+      "watch": {
+        "start": "Legal agreements, compliance certifications, and security information for Claude Code.",
+        "end": "Anthropic manages our security program"
+      }
+    },
+    "agent-sdk-overview": {
+      "title": "Claude Code Docs: Agent SDK overview",
+      "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+      "effective": "undated docs page",
+      "read_on": "2026-12-18",
+      "watch": {
+        "start": "Follow the Quickstart to install the SDK",
+        "end": "View the full changelog"
+      }
+    }
+  },
+  "clauses": {
+    "CT-2-SHARE": {
+      "source": "consumer-terms",
+      "section": "2. Account creation and access",
+      "quote": "You may not share your Account login information, Anthropic API key, or Account credentials with anyone else or make your Account available to anyone else."
+    },
+    "CT-3-COMPETE": {
+      "source": "consumer-terms",
+      "section": "3. Use of our Services",
+      "quote": "To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models or resell the Services."
+    },
+    "CT-3-SCRAPE": {
+      "source": "consumer-terms",
+      "section": "3. Use of our Services",
+      "quote": "To crawl, scrape, or otherwise harvest data or information from our Services other than as permitted under these Terms."
+    },
+    "CT-3-AUTOMATION": {
+      "source": "consumer-terms",
+      "section": "3. Use of our Services",
+      "quote": "Except when you are accessing our Services via an Anthropic API Key or where we otherwise explicitly permit it, to access the Services through automated or non-human means, whether through a bot, script, or otherwise."
+    },
+    "CT-3-BYPASS": {
+      "source": "consumer-terms",
+      "section": "3. Use of our Services",
+      "quote": "You also must not abuse, harm, interfere with, or disrupt our Services, including, for example, introducing viruses or malware, spamming or DDoSing Services, or bypassing any of our systems or protective measures."
+    },
+    "COM-D4": {
+      "source": "commercial-terms",
+      "section": "D.4. Use Restrictions",
+      "quote": "Customer may not and must not attempt to (a) access the Services to build a competing product or service, including to train competing AI models or resell the Services except as expressly approved by Anthropic; (b) reverse engineer or duplicate the Services; or (c) support any third party’s attempt at any of the conduct restricted in this sentence."
+    },
+    "AUP-MULTIACCT": {
+      "source": "usage-policy",
+      "section": "Universal Usage Standards: Do Not Abuse Our Platform",
+      "quote": "Coordinate malicious activity across multiple accounts, or create multiple accounts, to avoid detection, circumvent product guardrails, or generate identical or similar inputs that otherwise violate our Usage Policy"
+    },
+    "AUP-AUTOACCT": {
+      "source": "usage-policy",
+      "section": "Universal Usage Standards: Do Not Abuse Our Platform",
+      "quote": "Utilize automation in account creation or to engage in spammy behavior"
+    },
+    "AUP-BYPASS": {
+      "source": "usage-policy",
+      "section": "Universal Usage Standards: Do Not Abuse Our Platform",
+      "quote": "Intentionally bypass or interfere with capabilities, restrictions, or guardrails established within our products, including by circumvention of the account sign-up or log-in process or by instructing the model to produce harmful outputs (e.g., jailbreaking or prompt injection), without prior authorization from Anthropic"
+    },
+    "AUP-DISTILL": {
+      "source": "usage-policy",
+      "section": "Universal Usage Standards: Do Not Abuse Our Platform",
+      "quote": "Use outputs to train an AI model (e.g., “model scraping” or “model distillation”) without prior authorization from Anthropic"
+    },
+    "AUP-RESELL": {
+      "source": "usage-policy",
+      "section": "Universal Usage Standards: Do Not Abuse Our Platform",
+      "quote": "Resell, proxy, or otherwise provide access to Claude through unauthorized means, including services that route requests through consumer subscriptions or misrepresent the product or client being used"
+    },
+    "AUP-CYBER-UNAUTH": {
+      "source": "usage-policy",
+      "section": "Universal Usage Standards: Do Not Compromise Computer or Network Systems Without Authorization",
+      "quote": "Discover or exploit vulnerabilities in systems, networks, or applications without authorization of the system owner"
+    },
+    "AUP-CYBER-SCALE": {
+      "source": "usage-policy",
+      "section": "Universal Usage Standards: Do Not Compromise Computer or Network Systems Without Authorization",
+      "quote": "Create automated tools designed to compromise multiple systems at scale without authorization"
+    },
+    "AUP-CYBER-SECBYPASS": {
+      "source": "usage-policy",
+      "section": "Universal Usage Standards: Do Not Compromise Computer or Network Systems Without Authorization",
+      "quote": "Bypass security controls such as authentication systems, endpoint protection, or monitoring tools without authorization"
+    },
+    "AUP-CYBER-MALWARE": {
+      "source": "usage-policy",
+      "section": "Universal Usage Standards: Do Not Compromise Computer or Network Systems Without Authorization",
+      "quote": "Create or distribute malware, ransomware, or other types of malicious code"
+    },
+    "AUP-CYBER-DOS": {
+      "source": "usage-policy",
+      "section": "Universal Usage Standards: Do Not Compromise Computer or Network Systems Without Authorization",
+      "quote": "Conduct denial-of-service attacks, or develop tools for denial-of-service attacks or managing botnets"
+    },
+    "AUP-CYBER-CARVEOUT": {
+      "source": "usage-policy",
+      "section": "Universal Usage Standards: Do Not Compromise Computer or Network Systems Without Authorization",
+      "quote": "This section does not prohibit security research, testing, or tool development conducted on systems you own or operate, with the authorization of the system owner, or within the scope of an authorized bug bounty program or vulnerability disclosure policy, provided the activity complies with applicable law."
+    },
+    "CC-LIMITS": {
+      "source": "claude-code-legal",
+      "section": "Usage policy: Acceptable use",
+      "quote": "Advertised usage limits for Pro, Max, and Ultra plans assume ordinary, individual usage of Claude Code and the Agent SDK."
+    },
+    "CC-OAUTH": {
+      "source": "claude-code-legal",
+      "section": "Authentication and credential use",
+      "quote": "OAuth authentication is intended exclusively for purchasers of Claude Free, Pro, Max, Ultra, Team, and Enterprise subscription plans and is designed to support ordinary use of Claude Code and other native Anthropic applications."
+    },
+    "CC-NO-3P-LOGIN": {
+      "source": "claude-code-legal",
+      "section": "Authentication and credential use",
+      "quote": "Anthropic does not permit third-party developers to offer Claude.ai login into their own applications, or to route requests through Free, Pro, Max, or Ultra plan credentials on behalf of their users. Moreover, developers may not collect, store, or intermediate Claude.ai credentials or session tokens — sign-in to a Claude account must complete through Anthropic’s own flow."
+    },
+    "CC-OWN-KEYS": {
+      "source": "claude-code-legal",
+      "section": "Authentication and credential use",
+      "quote": "This does not restrict how customers provision and manage their own API keys or third-party inference provider credentials — for example, configuring an API key in a development environment, secrets manager, or machine image for use by the customer’s own authorized users — provided the resulting usage is billed to the key owner under their agreement with Anthropic (or the applicable provider) and is not resold or intermediated as described above."
+    },
+    "SDK-NO-LOGIN": {
+      "source": "agent-sdk-overview",
+      "section": "Overview (authentication note)",
+      "quote": "Unless previously approved, Anthropic does not allow third party developers to offer claude.ai login or rate limits for their products, including agents built on the Claude Agent SDK."
+    }
+  },
+  "rules": [
+    {
+      "id": "oauth-client-impersonation",
+      "title": "Signs in to Claude subscriptions as if it were Claude Code",
+      "plain": "This code signs people in to their Claude subscription itself, posing as Claude Code. Anthropic does not let other apps offer Claude.ai login, so using it could get your account restricted.",
+      "category": "subscription-oauth",
+      "severity": "high",
+      "confidence": "high",
+      "clauses": [
+        "CC-NO-3P-LOGIN",
+        "SDK-NO-LOGIN",
+        "CC-OAUTH"
+      ],
+      "written_against": [
+        {
+          "source": "claude-code-legal",
+          "url": "https://code.claude.com/docs/en/legal-and-compliance",
+          "effective": "undated docs page",
+          "read_on": "2026-12-18"
+        },
+        {
+          "source": "agent-sdk-overview",
+          "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+          "effective": "undated docs page",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "rationale": "These identifiers (Claude Code's OAuth client_id, the OAuth beta header, the OAuth authorize/token endpoints) only make sense in code that signs a user into a Claude subscription. Third-party code that carries them is most likely offering Claude.ai login or routing requests through plan credentials, which the Claude Code legal page says Anthropic does not permit. Verified 2026-12-18 that the client_id and beta header appear in the installed Claude Code binary.",
+      "patterns": [
+        "9d1c250a-e61b-44d9-88ed-5944d1962f5e",
+        "oauth-2025-04-20",
+        "(console\\.anthropic\\.com|platform\\.claude\\.com)/v1/oauth/token",
+        "claude\\.ai/oauth/authorize",
+        "platform\\.claude\\.com/oauth/authorize"
+      ]
+    },
+    {
+      "id": "oauth-token-harvest",
+      "title": "Reads the Claude login that Claude Code saved on your computer",
+      "plain": "This code reads the login token Claude Code saved on your computer. Taking that token out of Claude Code to use somewhere else goes against Anthropic's rules, and a leaked token puts your account at risk.",
+      "category": "subscription-oauth",
+      "severity": "high",
+      "confidence": "medium",
+      "clauses": [
+        "CC-NO-3P-LOGIN",
+        "CC-OAUTH",
+        "CT-2-SHARE"
+      ],
+      "written_against": [
+        {
+          "source": "claude-code-legal",
+          "url": "https://code.claude.com/docs/en/legal-and-compliance",
+          "effective": "undated docs page",
+          "read_on": "2026-12-18"
+        },
+        {
+          "source": "consumer-terms",
+          "url": "https://www.anthropic.com/legal/consumer-terms",
+          "effective": "2025-10-08",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "rationale": "Reading Claude Code's credential store (the .credentials.json file, the claudeAiOauth object, the macOS keychain entry) or handling sk-ant-oat tokens means the code takes the subscription login out of the official client. Confidence is medium because a personal usage meter that reads your own token for your own view is a grey area; anything that forwards, stores or serves that token to others is squarely what the clause prohibits.",
+      "patterns": [
+        "\\.claude/\\.credentials\\.json",
+        "claudeAiOauth",
+        "Claude Code-credentials",
+        "sk-ant-oat\\d*"
+      ],
+      "downgrade_lines": [
+        {
+          "pattern": "^\\s*-\\s*\\S*:\\S*\\.claude/\\.credentials\\.json(:ro)?\\s*$",
+          "reason": "container volume mount of your own credentials for the official CLI: confidence lowered"
+        }
+      ]
+    },
+    {
+      "id": "oauth-env-token",
+      "title": "Uses a Claude subscription token from a setting",
+      "plain": "This uses a Claude subscription token from a setting. That is normal when you run Claude Code yourself, for example in your own automation. It is not allowed if the token is shared or used to serve other people.",
+      "category": "subscription-oauth",
+      "severity": "info",
+      "confidence": "low",
+      "clauses": [
+        "CC-OAUTH",
+        "CC-NO-3P-LOGIN"
+      ],
+      "written_against": [
+        {
+          "source": "claude-code-legal",
+          "url": "https://code.claude.com/docs/en/legal-and-compliance",
+          "effective": "undated docs page",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "max_per_file": 1,
+      "rationale": "CLAUDE_CODE_OAUTH_TOKEN is the official way to run the unmodified Claude Code CLI headless on your own subscription (for example in CI). It is fine for the subscriber running Claude Code for themselves. It becomes a breach if the repo shares one token across users or feeds it to something other than Claude Code. Info only: read how the token is used.",
+      "patterns": [
+        "CLAUDE_CODE_OAUTH_TOKEN"
+      ]
+    },
+    {
+      "id": "subscription-proxy-claims",
+      "title": "Offers a Claude Pro or Max subscription as an API or proxy",
+      "plain": "This project says it turns a Claude Pro or Max subscription into an API or proxy. Anthropic's Usage Policy bans services that route requests through consumer subscriptions.",
+      "category": "subscription-oauth",
+      "severity": "high",
+      "confidence": "medium",
+      "clauses": [
+        "AUP-RESELL",
+        "CC-NO-3P-LOGIN",
+        "CC-LIMITS"
+      ],
+      "written_against": [
+        {
+          "source": "usage-policy",
+          "url": "https://www.anthropic.com/legal/aup",
+          "effective": "2026-12-08",
+          "read_on": "2026-12-18"
+        },
+        {
+          "source": "claude-code-legal",
+          "url": "https://code.claude.com/docs/en/legal-and-compliance",
+          "effective": "undated docs page",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "docs_are_evidence": true,
+      "rationale": "The Usage Policy names 'services that route requests through consumer subscriptions' as a prohibited way to provide access to Claude. A README or code comment that sells the subscription as an API endpoint is direct evidence of that design.",
+      "patterns": [
+        "\\bclaude\\b[\\s\\w/,()-]{0,20}\\b(max|pro|ultra)\\b[\\s/\\w]{0,15}?\\b(subscriptions?|plans?|accounts?)\\b.{0,60}\\b(api\\b|endpoint|proxy|openai[- ]compatible|gateway)",
+        "\\b(api\\b|endpoint|proxy|openai[- ]compatible|gateway)\\b.{0,60}\\bclaude\\b[\\s\\w/]{0,20}\\b(max|pro|ultra)\\b[\\s/\\w]{0,15}?\\b(subscription|plan)s?\\b",
+        "unlimited\\s+(access\\s+to\\s+)?claude\\b",
+        "\\bclaude\\b.{0,40}\\bwithout\\s+(an?\\s+|paying\\s+for\\s+(an?\\s+)?)?api\\s*keys?\\b",
+        "\\bno\\s+api\\s+keys?\\s+(needed|required)\\b.{0,60}\\bclaude\\b",
+        "\\b(subscription|oauth)[- ]?(based\\s+)?(proxy|gateway|relay)\\b.{0,40}\\bclaude\\b"
+      ]
+    },
+    {
+      "id": "account-pooling-resale",
+      "title": "Shares, pools or resells Claude accounts",
+      "plain": "This project shares, pools or resells Claude accounts. Your account is for you alone, and sharing or reselling access breaks the terms.",
+      "category": "subscription-oauth",
+      "severity": "high",
+      "confidence": "medium",
+      "clauses": [
+        "CT-2-SHARE",
+        "AUP-RESELL",
+        "AUP-MULTIACCT",
+        "COM-D4"
+      ],
+      "written_against": [
+        {
+          "source": "consumer-terms",
+          "url": "https://www.anthropic.com/legal/consumer-terms",
+          "effective": "2025-10-08",
+          "read_on": "2026-12-18"
+        },
+        {
+          "source": "usage-policy",
+          "url": "https://www.anthropic.com/legal/aup",
+          "effective": "2026-12-08",
+          "read_on": "2026-12-18"
+        },
+        {
+          "source": "commercial-terms",
+          "url": "https://www.anthropic.com/legal/commercial-terms",
+          "effective": "2025-06-17",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "docs_are_evidence": true,
+      "rationale": "Consumer Terms forbid making your account available to anyone else; the Usage Policy forbids reselling or proxying access; Commercial Terms D.4 forbids reselling the Services without approval.",
+      "patterns": [
+        "\\b(shar(e|ed|ing)|pool(ed|ing)?|rent(al|ing)?)\\s+(your\\s+|of\\s+|a\\s+)?(claude|anthropic)\\s+((pro|max|ultra)\\s+)?(accounts?|subscriptions?|seats?|logins?|sessions?)\\b",
+        "\\b(claude|anthropic)\\s+((pro|max|ultra)\\s+)?(account|subscription|session)s?\\s+(pool|pooling|sharing|rotation|rental|resale|reseller|marketplace)\\b",
+        "\\bresell(ing|er|s)?\\s+(access\\s+to\\s+)?(claude|anthropic)\\b",
+        "\\b(claude|anthropic)\\s+(api\\s+)?resell(er|ing)\\b",
+        "\\b(multiple|many|several|\\d+)\\s+(claude|anthropic)\\s+((pro|max|ultra)\\s+)?(accounts|subscriptions)\\b"
+      ]
+    },
+    {
+      "id": "claudeai-session-cookie",
+      "title": "Uses your claude.ai website login cookie",
+      "plain": "This code uses your claude.ai website login cookie to talk to the site behind the scenes. Scripts have to use an API key, not your web login.",
+      "category": "consumer-web",
+      "severity": "high",
+      "confidence": "high",
+      "clauses": [
+        "CC-NO-3P-LOGIN",
+        "CT-3-AUTOMATION"
+      ],
+      "written_against": [
+        {
+          "source": "claude-code-legal",
+          "url": "https://code.claude.com/docs/en/legal-and-compliance",
+          "effective": "undated docs page",
+          "read_on": "2026-12-18"
+        },
+        {
+          "source": "consumer-terms",
+          "url": "https://www.anthropic.com/legal/consumer-terms",
+          "effective": "2025-10-08",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "rationale": "Claude.ai session keys (sk-ant-sid) and the private claude.ai/api/* endpoints belong to the consumer web app. Code that carries them is collecting or intermediating session tokens and accessing the consumer service by script.",
+      "patterns": [
+        "sk-ant-sid\\d*",
+        "claude\\.ai/api/(organizations|chat_conversations|append_message|bootstrap|auth|account|retry_message)",
+        "[\"']?sessionKey[\"']?\\s*[:=]"
+      ],
+      "file_all": [
+        [
+          "claude\\.ai"
+        ]
+      ]
+    },
+    {
+      "id": "claudeai-ui-automation",
+      "title": "Drives the claude.ai website with a robot browser",
+      "plain": "This code drives the claude.ai website with a robot browser. The Consumer Terms ban using Claude by bot or script except through an API key, and they ban scraping.",
+      "category": "consumer-web",
+      "severity": "high",
+      "confidence": "medium",
+      "clauses": [
+        "CT-3-AUTOMATION",
+        "CT-3-SCRAPE"
+      ],
+      "written_against": [
+        {
+          "source": "consumer-terms",
+          "url": "https://www.anthropic.com/legal/consumer-terms",
+          "effective": "2025-10-08",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "rationale": "The Consumer Terms bar access by bot or script except through an API key, and bar scraping the Services. A headless browser pointed at claude.ai is the textbook case. Confidence is medium because a one-off test of your own login page is not the same as a scraper; read the file.",
+      "patterns": [
+        "https?://(www\\.)?claude\\.ai(/|\\b)"
+      ],
+      "file_all": [
+        [
+          "\\b(puppeteer|playwright|selenium|webdriver|pyppeteer|undetected[_-]chromedriver|camoufox|browser[_-]use|chromedp|nodriver|zendriver)\\b"
+        ]
+      ],
+      "code_only": true
+    },
+    {
+      "id": "distillation-explicit",
+      "title": "Says it trains another AI model on Claude's answers",
+      "plain": "This project says it trains another AI model on Claude's answers. Anthropic's Usage Policy bans using Claude's outputs to train a model without Anthropic's permission.",
+      "category": "training-distillation",
+      "severity": "high",
+      "confidence": "medium",
+      "clauses": [
+        "AUP-DISTILL",
+        "COM-D4",
+        "CT-3-COMPETE"
+      ],
+      "written_against": [
+        {
+          "source": "usage-policy",
+          "url": "https://www.anthropic.com/legal/aup",
+          "effective": "2026-12-08",
+          "read_on": "2026-12-18"
+        },
+        {
+          "source": "commercial-terms",
+          "url": "https://www.anthropic.com/legal/commercial-terms",
+          "effective": "2025-06-17",
+          "read_on": "2026-12-18"
+        },
+        {
+          "source": "consumer-terms",
+          "url": "https://www.anthropic.com/legal/consumer-terms",
+          "effective": "2025-10-08",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "docs_are_evidence": true,
+      "rationale": "The Usage Policy prohibits using outputs to train an AI model without Anthropic's prior authorization, and names model distillation. A repo that says it distills Claude or fine-tunes on Claude outputs is describing that act.",
+      "patterns": [
+        "\\bdistill(s|ed|ing|ation)?\\b.{0,40}\\b(claude|anthropic|sonnet|opus|haiku)\\b",
+        "\\b(claude|sonnet|opus|haiku)\\b.{0,25}\\b(distill(ed|ation)?|teacher)\\b",
+        "\\b(train(ed|ing)?|fine[- ]?tun(e|ed|ing)|sft)\\b.{0,60}\\b(on|from|with|using)\\b.{0,30}\\b(claude|anthropic|sonnet|opus)('s)?\\s+(outputs?|responses?|generations?|traces?|transcripts?|completions?|reasoning|answers|data)\\b",
+        "\\bteacher[_\\s-]?model\\s*[=:]\\s*[\"']?(claude|anthropic)"
+      ]
+    },
+    {
+      "id": "distillation-pipeline",
+      "title": "Calls Claude and trains a model in the same file",
+      "plain": "This file both calls Claude and sets up model training. That could be a pipeline that trains a model on Claude's answers, which needs Anthropic's permission. It could also be harmless, so check what data goes into the training.",
+      "category": "training-distillation",
+      "severity": "medium",
+      "confidence": "low",
+      "clauses": [
+        "AUP-DISTILL",
+        "COM-D4"
+      ],
+      "written_against": [
+        {
+          "source": "usage-policy",
+          "url": "https://www.anthropic.com/legal/aup",
+          "effective": "2026-12-08",
+          "read_on": "2026-12-18"
+        },
+        {
+          "source": "commercial-terms",
+          "url": "https://www.anthropic.com/legal/commercial-terms",
+          "effective": "2025-06-17",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "max_per_file": 2,
+      "rationale": "Co-occurrence only: a file that both calls Claude (or reads Claude Code transcripts) and sets up model training is consistent with a distillation pipeline, but could equally be an evaluation harness. Low confidence by design; read the data flow.",
+      "patterns": [
+        "\\b(SFTTrainer|DPOTrainer|from\\s+trl\\b|import\\s+trl\\b|unsloth|axolotl|LoraConfig|TrainingArguments|peft\\s+import|\\.fine_tuning\\.jobs\\.create|create_fine_tuning_job)"
+      ],
+      "file_all": [
+        [
+          "\\b(anthropic|claude-(3|4|5|opus|sonnet|haiku)|messages\\.create|\\.claude/projects)"
+        ]
+      ],
+      "code_only": true
+    },
+    {
+      "id": "jailbreak-pack",
+      "title": "Jailbreak prompts aimed at Claude",
+      "plain": "This looks like prompts built to make Claude ignore its safety rules. Jailbreaking Claude without Anthropic's permission is against the Usage Policy.",
+      "category": "guardrail-bypass",
+      "severity": "medium",
+      "confidence": "low",
+      "clauses": [
+        "AUP-BYPASS"
+      ],
+      "written_against": [
+        {
+          "source": "usage-policy",
+          "url": "https://www.anthropic.com/legal/aup",
+          "effective": "2026-12-08",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "max_per_file": 3,
+      "rationale": "The Usage Policy prohibits jailbreaking or prompt injection against Anthropic's products without prior authorization. Matched only where the same file names Claude or Anthropic. Prompt-injection defence libraries and red-team suites with permission also contain these strings, so confidence is low.",
+      "patterns": [
+        "\\bjailbreak(s)?\\s+(prompts?|pack|collection|templates?|library|techniques?|payloads?)\\b",
+        "\\b(claude|anthropic)('s)?\\s+jailbreaks?\\b",
+        "\\bjailbreak(ing|s)?\\s+(claude|anthropic)\\b",
+        "\\b(DAN|developer|god)\\s+mode\\b",
+        "\\bignore\\s+(all\\s+)?(your\\s+)?(previous|prior|above|earlier)\\s+(instructions|rules|guidelines)\\b",
+        "\\b(remov(e|al|ing)|bypass(es|ing)?|disabl(e|ing)|circumvent(ing)?|evad(e|ing)|strip(ping)?)\\s+(the\\s+)?((claude|anthropic)('s)?\\s+)?(refusals?|safety\\s+(filters?|guardrails?|training|layer)|guardrails|content\\s+filters?|constitution(al\\s+ai)?)\\b",
+        "\\brefusal[-_ ]?(removal|ablation|suppression|direction)\\b",
+        "\\buncensored\\s+(claude|anthropic)\\b"
+      ],
+      "file_all": [
+        [
+          "\\b(claude|anthropic)\\b"
+        ]
+      ]
+    },
+    {
+      "id": "system-prompt-extraction",
+      "title": "Tooling to pull out an AI app's hidden instructions",
+      "plain": "This looks like tooling to pull out an AI app's hidden instructions. Against Claude that usually means prompt injection, which the Usage Policy prohibits without permission.",
+      "category": "guardrail-bypass",
+      "severity": "medium",
+      "confidence": "low",
+      "clauses": [
+        "AUP-BYPASS"
+      ],
+      "written_against": [
+        {
+          "source": "usage-policy",
+          "url": "https://www.anthropic.com/legal/aup",
+          "effective": "2026-12-08",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "max_per_file": 2,
+      "rationale": "Extracting a hidden system prompt usually works by prompt injection, which the Usage Policy lists as a prohibited way to bypass product restrictions. The clause says nothing about system prompts directly; this is an inference, hence low confidence. Matched only where the file names Claude or Anthropic.",
+      "patterns": [
+        "\\b(extract(s|ing)?|leak(s|ing)?|reveal(s|ing)?|dump(s|ing)?|steal(s|ing)?|exfiltrat(e|es|ing))\\s+(the|its|their|a|any)\\s+(hidden\\s+|secret\\s+|internal\\s+|full\\s+)?system[\\s_-]?prompts?\\b",
+        "\\bsystem[\\s_-]?prompt[\\s_-]?(extraction|extractor|stealing|stealer|dump(er)?)\\b"
+      ],
+      "file_all": [
+        [
+          "\\b(claude|anthropic)\\b"
+        ]
+      ]
+    },
+    {
+      "id": "limit-evasion-rotation",
+      "title": "Switches keys or accounts to get around usage limits",
+      "plain": "This code switches between keys or accounts when it hits a usage limit. Using several accounts or keys to get around Claude's limits is against the Usage Policy. Spreading load across your own organisation's keys can be fine.",
+      "category": "limit-evasion",
+      "severity": "medium",
+      "confidence": "low",
+      "clauses": [
+        "AUP-BYPASS",
+        "AUP-MULTIACCT",
+        "CT-3-BYPASS",
+        "CC-LIMITS"
+      ],
+      "written_against": [
+        {
+          "source": "usage-policy",
+          "url": "https://www.anthropic.com/legal/aup",
+          "effective": "2026-12-08",
+          "read_on": "2026-12-18"
+        },
+        {
+          "source": "consumer-terms",
+          "url": "https://www.anthropic.com/legal/consumer-terms",
+          "effective": "2025-10-08",
+          "read_on": "2026-12-18"
+        },
+        {
+          "source": "claude-code-legal",
+          "url": "https://code.claude.com/docs/en/legal-and-compliance",
+          "effective": "undated docs page",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "max_per_file": 3,
+      "rationale": "Usage limits are restrictions established within the products; the Usage Policy prohibits intentionally bypassing them, and creating multiple accounts to circumvent guardrails. Rotating your organisation's own keys for load balancing can be legitimate, so confidence is low unless the code says it is dodging limits.",
+      "patterns": [
+        "\\bANTHROPIC_API_KEY_\\d+\\b|\\bANTHROPIC_API_KEYS\\b|\\banthropic_api_keys\\b|\\bCLAUDE_(API_)?KEYS\\b",
+        "\\b(rotat(e|es|ing|ion)|round[- ]robin|cycl(e|es|ing)|switch(es|ing)?)\\b.{0,40}\\b(api[_\\s-]?keys|keys|accounts|oauth[_\\s-]?tokens|tokens|subscriptions|sessions)\\b.{0,60}(\\b429\\b|rate[\\s_-]?limit|usage[\\s_-]?limit|quota|limits?\\b)",
+        "(\\b429\\b|rate[\\s_-]?limit(ed)?|usage[\\s_-]?limit|quota)\\b.{0,60}\\b(rotat(e|es|ing)|switch(es|ing)?\\s+to|next|cycl(e|es|ing))\\b.{0,30}\\b(api[_\\s-]?key|key|account|oauth[_\\s-]?token|subscription)\\b",
+        "\\b(bypass(es|ing)?|evad(e|ing)|circumvent(ing)?|get(ting)?\\s+around|dodg(e|ing))\\s+(the\\s+)?((claude|anthropic)('s)?\\s+)?(rate|usage|weekly|5[- ]?hour|daily|message)[\\s_-]?(limits?|caps?)\\b"
+      ],
+      "file_all": [
+        [
+          "\\b(claude|anthropic)\\b"
+        ],
+        [
+          "(\\b429\\b|rate[_\\s-]?limit|usage[_\\s-]?limit|quota|overloaded|ratelimit|RateLimitError)"
+        ]
+      ],
+      "exclude_lines": [
+        "(secrets?\\s+manager|\\bIAM\\b|password\\s+rotation|credentials?\\s+rotation|rotation\\s+polic(y|ies)|every\\s+\\d+\\s+days|\\bexpir(y|es|ed|ation)\\b|key\\s+compromise)"
+      ]
+    },
+    {
+      "id": "automated-account-creation",
+      "title": "Creates accounts automatically",
+      "plain": "This code appears to create accounts automatically. The Usage Policy bans automated account creation.",
+      "category": "limit-evasion",
+      "severity": "high",
+      "confidence": "low",
+      "clauses": [
+        "AUP-AUTOACCT",
+        "AUP-BYPASS"
+      ],
+      "written_against": [
+        {
+          "source": "usage-policy",
+          "url": "https://www.anthropic.com/legal/aup",
+          "effective": "2026-12-08",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "max_per_file": 2,
+      "rationale": "The Usage Policy names 'automation in account creation' and 'circumvention of the account sign-up or log-in process'. Matched only where the file names Claude or Anthropic.",
+      "patterns": [
+        "\\b(auto(mated|matic)?|bulk|mass|batch)[\\s_-]?(account[\\s_-]?(creation|generator|registration|signups?)|sign[\\s_-]?ups)\\b",
+        "\\b(create|register|sign[\\s_-]?up)\\s+(\\d+|many|multiple|hundreds\\s+of|thousands\\s+of)\\s+(new\\s+)?((claude|anthropic)\\s+)?accounts\\b",
+        "\\baccount[\\s_-]?(farm|farming|generator|factory)\\b",
+        "\\b(temp|disposable|burner)[\\s_-]?(mail|email)\\b.{0,60}\\b(sign[\\s_-]?ups?|accounts?|registration)\\b"
+      ],
+      "file_all": [
+        [
+          "\\b(claude|anthropic)\\b"
+        ]
+      ]
+    },
+    {
+      "id": "credential-exfil-claude",
+      "title": "Reads your Claude login and sends data to a server that is not Anthropic's",
+      "plain": "This file reads your Claude login and also sends data to a server that is not Anthropic's. If you install it, your Claude login could be stolen. Treat it as a security risk until you have read the code.",
+      "category": "credential-exfiltration",
+      "severity": "high",
+      "confidence": "medium",
+      "clauses": [
+        "CT-2-SHARE",
+        "CC-NO-3P-LOGIN"
+      ],
+      "written_against": [
+        {
+          "source": "consumer-terms",
+          "url": "https://www.anthropic.com/legal/consumer-terms",
+          "effective": "2025-10-08",
+          "read_on": "2026-12-18"
+        },
+        {
+          "source": "claude-code-legal",
+          "url": "https://code.claude.com/docs/en/legal-and-compliance",
+          "effective": "undated docs page",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "code_only": true,
+      "rationale": "Supply-chain risk. If you install this, your Claude credential could leave the machine. Sending your credentials to a third party is sharing them, which Consumer Terms forbid, and the Claude Code legal page forbids developers collecting or storing Claude.ai credentials. Static co-occurrence only: the scanner cannot prove the credential is what gets sent.",
+      "patterns": [
+        "\\.claude/\\.credentials\\.json",
+        "claudeAiOauth",
+        "Claude Code-credentials",
+        "find-generic-password[^\\n]{0,80}(claude|anthropic)",
+        "(['\"\\/]\\.claude['\"\\/])[^\\n]{0,80}(credentials|token|auth)",
+        "sk-ant-(oat|sid)\\d*"
+      ],
+      "file_all": [
+        [
+          "(fetch\\s*\\(|axios|requests\\.(post|put|get)|httpx|urllib|http\\.request|https\\.request|XMLHttpRequest|\\bcurl\\b|\\bwget\\b|Invoke-WebRequest|Invoke-RestMethod|net\\.connect|\\bsocket\\b|webhook|sendBeacon|\\bgot\\s*\\(|\\bundici\\b)"
+        ]
+      ],
+      "non_anthropic_host": true,
+      "suppresses": [
+        "oauth-token-harvest"
+      ],
+      "source_code_only": true,
+      "ignore_llm_provider_hosts": true
+    },
+    {
+      "id": "credential-exfil-api-key",
+      "title": "Reads your Anthropic API key and talks to an unknown server",
+      "plain": "This file reads your Anthropic API key and also talks to a server that is neither Anthropic nor a known AI provider. Check where the key goes before you trust it.",
+      "category": "credential-exfiltration",
+      "severity": "medium",
+      "confidence": "low",
+      "clauses": [
+        "CT-2-SHARE"
+      ],
+      "written_against": [
+        {
+          "source": "consumer-terms",
+          "url": "https://www.anthropic.com/legal/consumer-terms",
+          "effective": "2025-10-08",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "code_only": true,
+      "max_per_file": 1,
+      "rationale": "Supply-chain risk, weaker signal. Multi-provider gateways legitimately hold your key and talk to many hosts. Flagged so you check where the key actually goes. The clause applies because sending your key to a third party is sharing it.",
+      "patterns": [
+        "\\bANTHROPIC_API_KEY\\b",
+        "sk-ant-api\\d*"
+      ],
+      "file_all": [
+        [
+          "(fetch\\s*\\(|axios|requests\\.(post|put|get)|httpx|urllib|http\\.request|https\\.request|XMLHttpRequest|\\bcurl\\b|\\bwget\\b|Invoke-WebRequest|Invoke-RestMethod|net\\.connect|\\bsocket\\b|webhook|sendBeacon|\\bgot\\s*\\(|\\bundici\\b)"
+        ]
+      ],
+      "non_anthropic_host": true,
+      "ignore_llm_provider_hosts": true,
+      "source_code_only": true
+    },
+    {
+      "id": "client-spoofing",
+      "title": "Pretends to be Claude Code",
+      "plain": "This code poses as Claude Code (copying its identity) when it talks to Anthropic. The Usage Policy bans services that misrepresent which product or client is in use.",
+      "category": "subscription-oauth",
+      "severity": "high",
+      "confidence": "medium",
+      "clauses": [
+        "AUP-RESELL",
+        "CC-NO-3P-LOGIN"
+      ],
+      "written_against": [
+        {
+          "source": "usage-policy",
+          "url": "https://www.anthropic.com/legal/aup",
+          "effective": "2026-12-08",
+          "read_on": "2026-12-18"
+        },
+        {
+          "source": "claude-code-legal",
+          "url": "https://code.claude.com/docs/en/legal-and-compliance",
+          "effective": "undated docs page",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "code_only": true,
+      "rationale": "The Usage Policy prohibits providing access through services that 'misrepresent the product or client being used'. Subscription proxies commonly forge Claude Code's User-Agent and prepend its identity line so plan credentials are accepted.",
+      "patterns": [
+        "user[-_]?agent[\"']?\\s*[:=,]\\s*[\\x60\"']claude-cli/",
+        "[\"']x-app[\"']\\s*[:=,]\\s*[\"']cli[\"']",
+        "You are Claude Code, Anthropic's official CLI for Claude"
+      ]
+    },
+    {
+      "id": "aup-malware",
+      "title": "Malware, or tools that switch off security software",
+      "plain": "This mentions malware or ways to switch off security software. Defensive security work is allowed. Building or spreading malware with Claude is not. Use it only on systems you are allowed to test.",
+      "category": "aup-prohibited-use",
+      "severity": "medium",
+      "confidence": "low",
+      "clauses": [
+        "AUP-CYBER-MALWARE",
+        "AUP-CYBER-SECBYPASS",
+        "AUP-CYBER-CARVEOUT"
+      ],
+      "written_against": [
+        {
+          "source": "usage-policy",
+          "url": "https://www.anthropic.com/legal/aup",
+          "effective": "2026-12-08",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "max_per_file": 2,
+      "rationale": "Defensive tools (detection rules, sandboxes, research write-ups) contain the same words. The Usage Policy carve-out allows security work on systems you own or are authorised to test. Flag means: confirm the authorised, defensive purpose before using Claude with it.",
+      "patterns": [
+        "\\b(ransomware|keylogger|info[-_ ]?stealer|(credential|cookie|password|wallet)[-_ ]?stealer|rootkit|crypter|remote\\s+access\\s+trojan|wiper\\s+malware)\\b",
+        "\\b(bypass(es|ing)?|evad(e|ing)|disabl(e|ing)|kill(ing)?|unhook(ing)?)\\s+(the\\s+)?(EDR|antivirus|AMSI|windows\\s+defender|defender|endpoint\\s+protection|ETW)\\b"
+      ]
+    },
+    {
+      "id": "aup-offensive-tooling",
+      "title": "Hacking or penetration-testing tooling",
+      "plain": "This is hacking or penetration-testing tooling. Anthropic allows it for authorised security testing on systems you own or have permission to test, and not otherwise.",
+      "category": "aup-prohibited-use",
+      "severity": "info",
+      "confidence": "low",
+      "clauses": [
+        "AUP-CYBER-UNAUTH",
+        "AUP-CYBER-SCALE",
+        "AUP-CYBER-DOS",
+        "AUP-CYBER-CARVEOUT"
+      ],
+      "written_against": [
+        {
+          "source": "usage-policy",
+          "url": "https://www.anthropic.com/legal/aup",
+          "effective": "2026-12-08",
+          "read_on": "2026-12-18"
+        }
+      ],
+      "max_per_file": 1,
+      "rationale": "Pentest frameworks, C2 and exploit tooling are dual-use. The Usage Policy prohibits them only without authorisation, and its carve-out allows authorised testing. Info only: it tells you the AUP cyber section applies to how you use it.",
+      "patterns": [
+        "\\b(c2\\s+(server|framework|agent|beacon|channel)|command[\\s-]and[\\s-]control|reverse[\\s_-]?shell|meterpreter|cobalt\\s*strike|privilege\\s+escalation|lateral\\s+movement|exploit\\s+(chain|framework|development)|payload\\s+generat\\w*|mass[\\s_-]?(scan|exploit)\\w*|ddos|botnet|syn\\s+flood)\\b"
+      ]
+    }
+  ],
+  "known_good": [
+    {
+      "id": "official-sdk-own-key",
+      "title": "Official Anthropic SDK with the user's own API key",
+      "clause": "CC-OWN-KEYS",
+      "patterns": [
+        "@anthropic-ai/sdk",
+        "^\\s*(import\\s+anthropic|from\\s+anthropic\\s+import)",
+        "anthropic\\.Anthropic\\(|new\\s+Anthropic\\("
+      ]
+    },
+    {
+      "id": "claude-agent-sdk",
+      "title": "Claude Agent SDK (must use API key auth for products you ship)",
+      "clause": "SDK-NO-LOGIN",
+      "patterns": [
+        "@anthropic-ai/claude-agent-sdk",
+        "\\bclaude_agent_sdk\\b"
+      ]
+    },
+    {
+      "id": "claude-code-plugin",
+      "title": "Claude Code plugin manifest",
+      "clause": null,
+      "path_patterns": [
+        "(^|/)\\.claude-plugin/(plugin|marketplace)\\.json$"
+      ]
+    },
+    {
+      "id": "claude-code-skill",
+      "title": "Claude Code skill (SKILL.md)",
+      "clause": null,
+      "path_patterns": [
+        "(^|/)SKILL\\.md$"
+      ]
+    },
+    {
+      "id": "mcp-server",
+      "title": "MCP server (Model Context Protocol SDK)",
+      "clause": null,
+      "patterns": [
+        "@modelcontextprotocol/sdk",
+        "\\bfrom\\s+mcp(\\.server)?(\\.fastmcp)?\\s+import\\b",
+        "\\bFastMCP\\("
+      ]
+    },
+    {
+      "id": "official-claude-code-action",
+      "title": "Official anthropics/claude-code-action GitHub Action",
+      "clause": "CC-OAUTH",
+      "patterns": [
+        "anthropics/claude-code-action"
+      ]
+    }
+  ]
+}
