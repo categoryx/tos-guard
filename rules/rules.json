@@ -100,27 +100,32 @@
     "CT-2-SHARE": {
       "source": "consumer-terms",
       "section": "2. Account creation and access",
-      "quote": "You may not share your Account login information, Anthropic API key, or Account credentials with anyone else or make your Account available to anyone else."
+      "quote": "You may not share your Account login information, Anthropic API key, or Account credentials with anyone else or make your Account available to anyone else.",
+      "region": "uk"
     },
     "CT-3-COMPETE": {
       "source": "consumer-terms",
       "section": "3. Use of our Services",
-      "quote": "To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models or resell the Services."
+      "quote": "To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models or resell the Services.",
+      "region": "uk"
     },
     "CT-3-SCRAPE": {
       "source": "consumer-terms",
       "section": "3. Use of our Services",
-      "quote": "To crawl, scrape, or otherwise harvest data or information from our Services other than as permitted under these Terms."
+      "quote": "To crawl, scrape, or otherwise harvest data or information from our Services other than as permitted under these Terms.",
+      "region": "uk"
     },
     "CT-3-AUTOMATION": {
       "source": "consumer-terms",
       "section": "3. Use of our Services",
-      "quote": "Except when you are accessing our Services via an Anthropic API Key or where we otherwise explicitly permit it, to access the Services through automated or non-human means, whether through a bot, script, or otherwise."
+      "quote": "Except when you are accessing our Services via an Anthropic API Key or where we otherwise explicitly permit it, to access the Services through automated or non-human means, whether through a bot, script, or otherwise.",
+      "region": "uk"
     },
     "CT-3-BYPASS": {
       "source": "consumer-terms",
       "section": "3. Use of our Services",
-      "quote": "You also must not abuse, harm, interfere with, or disrupt our Services, including, for example, introducing viruses or malware, spamming or DDoSing Services, or bypassing any of our systems or protective measures."
+      "quote": "You also must not abuse, harm, interfere with, or disrupt our Services, including, for example, introducing viruses or malware, spamming or DDoSing Services, or bypassing any of our systems or protective measures.",
+      "region": "uk"
     },
     "COM-D4": {
       "source": "commercial-terms",
