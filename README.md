@@ -71,6 +71,17 @@ For a machine-readable report (for scripts or CI):
 
 Exit codes: `0` no warning signs · `1` check before installing · `2` do not install yet · `3` error.
 
+## Our observations
+
+We check AI tools on GitHub before we use them. These are patterns we have seen in those tools. We do not name the repos, projects or people involved: code changes, and naming one would be an accusation rather than an observation.
+
+- **Pretending to be Claude Code.** Code that copies Claude Code's name, user agent or opening line so Anthropic's servers treat its requests as coming from the real Claude Code.
+- **Reusing your subscription login.** Code that takes the login token from your Claude Pro or Max plan and uses it to power a different app, sometimes from a server you do not control.
+- **Routing a subscription through someone else's proxy.** Tools that turn a Claude subscription into an "API" for other apps or other people.
+- **Scraping claude.ai.** Robot browsers, or the site's private web endpoints called with your login cookie.
+
+Often only one part of a tool has the problem, such as one optional provider, and the rest is fine. ToS Guard points to the file and line so you can judge for yourself.
+
 ## Patterns we have seen
 
 These are the kinds of tools ToS Guard is built to catch. We describe the patterns rather than naming projects, because projects change and a pattern in one version may be fixed in the next.
